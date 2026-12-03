@@ -1,0 +1,7 @@
+#include <stdio.h>
+
+int main() {
+	// your code goes here
+ printf("This is my first print message in c");
+}
+

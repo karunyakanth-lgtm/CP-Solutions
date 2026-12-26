@@ -1,16 +1,8 @@
-#include <stdio.h>
+# Read X and Y from the input
+x, y = map(int, input().split())
 
-int main() {
-    int X, Y;
-    // Read Alice's and Bob's marks
-    scanf("%d %d", &X, &Y);
-    
-    // Check if Alice's score is at least twice Bob's score
-    if (X >= 2 * Y) {
-        printf("Yes\n");
-    } else {
-        printf("No\n");
-    }
-    
-    return 0;
-}
+# Check if Alice's score is at least twice Bob's score
+if x >= 2 * y:
+    print("Yes")
+else:
+    print("No")
